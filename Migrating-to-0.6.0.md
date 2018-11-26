@@ -1,6 +1,6 @@
 Version 0.6.0 introduced our initializer that configures CORS middleware attributes. If you were running a version prior to that you need to do some app configuration for updating.
 
-If your are migrating from that version you need to http://autodromo-teste-pr-302.herokuapp.com/run:
+If your are migrating from that version you need to run:
 
 `rails generate apicasso:install`
 
